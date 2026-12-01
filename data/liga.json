@@ -4,8 +4,8 @@
   "grupo": "Viernes - B",
   "fase": "Primer Split",
   "fuente": "https://virtual.fundaciovalldor7.com/cornella-hospitalet-f7-es-26-27/equipo/4497",
-  "actualizado": "2026-11-28",
-  "actualizado_ts": "2026-11-28T06:54:07+00:00",
+  "actualizado": "2026-12-01",
+  "actualizado_ts": "2026-12-01T09:14:59+00:00",
   "clasificacion": [
     {
       "pos": 1,
@@ -33,39 +33,39 @@
     },
     {
       "pos": 3,
-      "equipo": "Gossos FC",
+      "equipo": "Los Calaveras",
       "pts": 13,
       "pj": 7,
       "g": 4,
       "e": 1,
       "p": 2,
-      "gf": 29,
-      "gc": 23,
+      "gf": 27,
+      "gc": 21,
       "dg": 6
     },
     {
       "pos": 4,
-      "equipo": "Los Calaveras",
-      "pts": 11,
-      "pj": 7,
-      "g": 3,
-      "e": 2,
-      "p": 2,
-      "gf": 25,
-      "gc": 21,
-      "dg": 4
+      "equipo": "Gossos FC",
+      "pts": 13,
+      "pj": 8,
+      "g": 4,
+      "e": 1,
+      "p": 3,
+      "gf": 30,
+      "gc": 25,
+      "dg": 5
     },
     {
       "pos": 5,
       "equipo": "Almeda Veteranos",
-      "pts": 7,
-      "pj": 6,
-      "g": 2,
+      "pts": 10,
+      "pj": 7,
+      "g": 3,
       "e": 1,
       "p": 3,
-      "gf": 23,
-      "gc": 24,
-      "dg": -1
+      "gf": 25,
+      "gc": 25,
+      "dg": 0
     },
     {
       "pos": 6,
@@ -82,14 +82,14 @@
     {
       "pos": 7,
       "equipo": "Bolivia Dortmund",
-      "pts": 4,
+      "pts": 3,
       "pj": 8,
       "g": 1,
-      "e": 1,
-      "p": 6,
+      "e": 0,
+      "p": 7,
       "gf": 9,
-      "gc": 33,
-      "dg": -24
+      "gc": 35,
+      "dg": -26
     }
   ],
   "plantilla": [
@@ -725,9 +725,9 @@
       "rival": "Los Calaveras",
       "local": false,
       "fecha": "2026-12-04",
-      "hora": "22:30",
-      "campo": "UE Sant Ildefons (Cornellà) · F7 C1",
-      "estado": "pendiente",
+      "hora": "",
+      "campo": "UE Sant Ildefons (Cornellà)",
+      "estado": "aplazado",
       "gf": null,
       "gc": null,
       "acta": "113631"
@@ -1020,18 +1020,18 @@
     {
       "local": "Almeda Veteranos",
       "visitante": "Gossos FC",
-      "gf": null,
-      "gc": null,
-      "estado": "pendiente",
+      "gf": "2",
+      "gc": "1",
+      "estado": "jugado",
       "fecha": "2026-11-27",
-      "hora": "22:25",
+      "hora": "",
       "campo": "CD Almeda (Cornellà) · F7 C2"
     },
     {
       "local": "Bolivia Dortmund",
       "visitante": "Los Calaveras",
       "gf": "0",
-      "gc": "0",
+      "gc": "2",
       "estado": "jugado",
       "fecha": "2026-11-27",
       "hora": "",
@@ -1072,10 +1072,10 @@
       "visitante": "La Farga FC",
       "gf": null,
       "gc": null,
-      "estado": "pendiente",
+      "estado": "aplazado",
       "fecha": "2026-12-04",
-      "hora": "22:30",
-      "campo": "UE Sant Ildefons (Cornellà) · F7 C1"
+      "hora": "",
+      "campo": "UE Sant Ildefons (Cornellà)"
     },
     {
       "local": "Almeda Veteranos",
@@ -1506,132 +1506,6 @@
         }
       ]
     },
-    "Gossos FC": {
-      "id": "4494",
-      "plantilla": [
-        {
-          "id": "v3",
-          "dorsal": "3",
-          "posicion": "Portero",
-          "nombre": "Alejandro Godoy Martínez",
-          "edad": 21,
-          "pj": 7,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v5",
-          "dorsal": "5",
-          "posicion": "Medio",
-          "nombre": "Isaac Huguet Cámara",
-          "edad": 22,
-          "pj": 7,
-          "goles": 4,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v7",
-          "dorsal": "7",
-          "posicion": "Carrilero",
-          "nombre": "Alejandro Comas Martínez",
-          "edad": 19,
-          "pj": 7,
-          "goles": 5,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v8",
-          "dorsal": "8",
-          "posicion": "Medio",
-          "nombre": "Miguel Angel Hernández Gutiérrez",
-          "edad": 19,
-          "pj": 7,
-          "goles": 3,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v9",
-          "dorsal": "9",
-          "posicion": "Medio",
-          "nombre": "Marc Torres Ruiz",
-          "edad": 20,
-          "pj": 6,
-          "goles": 6,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v10",
-          "dorsal": "10",
-          "posicion": "Carrilero",
-          "nombre": "Aleix Arnalte Aguilar",
-          "edad": 18,
-          "pj": 7,
-          "goles": 3,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v11",
-          "dorsal": "11",
-          "posicion": "Delantero",
-          "nombre": "Asier Llobet Benavente",
-          "edad": 19,
-          "pj": 7,
-          "goles": 2,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v21",
-          "dorsal": "21",
-          "posicion": "Delantero",
-          "nombre": "Gonzalo Dopeso Cantalejo",
-          "edad": 19,
-          "pj": 7,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v97",
-          "dorsal": "97",
-          "posicion": "Defensa",
-          "nombre": "Biel Huguet Camara",
-          "edad": 19,
-          "pj": 7,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v-",
-          "dorsal": "-",
-          "posicion": "Entrenador/a",
-          "nombre": "Adria Sánchez Borja",
-          "edad": 18,
-          "pj": 0,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v-",
-          "dorsal": "-",
-          "posicion": "Delegado/a",
-          "nombre": "Antonio Huguet Craywinckel",
-          "edad": 50,
-          "pj": 0,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        }
-      ]
-    },
     "Los Calaveras": {
       "id": "298",
       "plantilla": [
@@ -1641,7 +1515,7 @@
           "posicion": "Portero",
           "nombre": "Ian Perez Artis",
           "edad": null,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1663,7 +1537,7 @@
           "posicion": "Defensa",
           "nombre": "David ventura Garrancho",
           "edad": 55,
-          "pj": 4,
+          "pj": 5,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1674,7 +1548,7 @@
           "posicion": "Medio",
           "nombre": "Carlos Sanz Moreno",
           "edad": 49,
-          "pj": 3,
+          "pj": 4,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1685,7 +1559,7 @@
           "posicion": "Medio",
           "nombre": "Luis Silva Ribera",
           "edad": 44,
-          "pj": 4,
+          "pj": 5,
           "goles": 6,
           "amarillas": 0,
           "rojas": 0
@@ -1696,8 +1570,8 @@
           "posicion": "Delantero",
           "nombre": "Cristobal Cabeza Farran",
           "edad": null,
-          "pj": 3,
-          "goles": 0,
+          "pj": 4,
+          "goles": 1,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1707,8 +1581,8 @@
           "posicion": "Medio",
           "nombre": "Ivan Gomez Garcia",
           "edad": 27,
-          "pj": 4,
-          "goles": 9,
+          "pj": 5,
+          "goles": 10,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1718,7 +1592,7 @@
           "posicion": "Medio",
           "nombre": "Pera Valcarcel Fernandez",
           "edad": 48,
-          "pj": 4,
+          "pj": 5,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1740,7 +1614,7 @@
           "posicion": "Medio",
           "nombre": "Mario Romo Morales",
           "edad": null,
-          "pj": 6,
+          "pj": 7,
           "goles": 3,
           "amarillas": 0,
           "rojas": 0
@@ -1750,9 +1624,135 @@
           "dorsal": "69",
           "posicion": "Delantero",
           "nombre": "Javier Perez Simo",
-          "edad": 54,
-          "pj": 6,
+          "edad": 55,
+          "pj": 7,
           "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ]
+    },
+    "Gossos FC": {
+      "id": "4494",
+      "plantilla": [
+        {
+          "id": "v3",
+          "dorsal": "3",
+          "posicion": "Portero",
+          "nombre": "Alejandro Godoy Martínez",
+          "edad": 21,
+          "pj": 8,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v5",
+          "dorsal": "5",
+          "posicion": "Medio",
+          "nombre": "Isaac Huguet Cámara",
+          "edad": 22,
+          "pj": 8,
+          "goles": 4,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v7",
+          "dorsal": "7",
+          "posicion": "Carrilero",
+          "nombre": "Alejandro Comas Martínez",
+          "edad": 19,
+          "pj": 8,
+          "goles": 5,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v8",
+          "dorsal": "8",
+          "posicion": "Medio",
+          "nombre": "Miguel Angel Hernández Gutiérrez",
+          "edad": 19,
+          "pj": 7,
+          "goles": 3,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v9",
+          "dorsal": "9",
+          "posicion": "Medio",
+          "nombre": "Marc Torres Ruiz",
+          "edad": 20,
+          "pj": 7,
+          "goles": 6,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v10",
+          "dorsal": "10",
+          "posicion": "Carrilero",
+          "nombre": "Aleix Arnalte Aguilar",
+          "edad": 18,
+          "pj": 8,
+          "goles": 3,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v11",
+          "dorsal": "11",
+          "posicion": "Delantero",
+          "nombre": "Asier Llobet Benavente",
+          "edad": 19,
+          "pj": 7,
+          "goles": 2,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v21",
+          "dorsal": "21",
+          "posicion": "Delantero",
+          "nombre": "Gonzalo Dopeso Cantalejo",
+          "edad": 19,
+          "pj": 8,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v97",
+          "dorsal": "97",
+          "posicion": "Defensa",
+          "nombre": "Biel Huguet Camara",
+          "edad": 19,
+          "pj": 8,
+          "goles": 2,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v-",
+          "dorsal": "-",
+          "posicion": "Entrenador/a",
+          "nombre": "Adria Sánchez Borja",
+          "edad": 19,
+          "pj": 0,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v-",
+          "dorsal": "-",
+          "posicion": "Delegado/a",
+          "nombre": "Antonio Huguet Craywinckel",
+          "edad": 50,
+          "pj": 0,
+          "goles": 0,
           "amarillas": 0,
           "rojas": 0
         }
@@ -1778,8 +1778,8 @@
           "posicion": "Carrilero",
           "nombre": "isma Gómez Perea",
           "edad": 50,
-          "pj": 4,
-          "goles": 0,
+          "pj": 5,
+          "goles": 1,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1789,7 +1789,7 @@
           "posicion": "",
           "nombre": "Oskar Aleixandre Haro",
           "edad": 56,
-          "pj": 4,
+          "pj": 5,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1800,8 +1800,8 @@
           "posicion": "Medio",
           "nombre": "Sergio Fuentes Moreno",
           "edad": 48,
-          "pj": 5,
-          "goles": 10,
+          "pj": 6,
+          "goles": 11,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1822,7 +1822,7 @@
           "posicion": "Delantero",
           "nombre": "Sergi Giménez Imbernon",
           "edad": 33,
-          "pj": 3,
+          "pj": 4,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1833,7 +1833,7 @@
           "posicion": "Medio",
           "nombre": "Cristian Pocostales Yuste",
           "edad": 39,
-          "pj": 5,
+          "pj": 6,
           "goles": 6,
           "amarillas": 0,
           "rojas": 0
@@ -1844,7 +1844,7 @@
           "posicion": "Medio",
           "nombre": "Juan Pablo Cortés Mossello",
           "edad": 31,
-          "pj": 2,
+          "pj": 3,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1855,7 +1855,7 @@
           "posicion": "",
           "nombre": "jose antonio ruiz Pecho",
           "edad": 50,
-          "pj": 4,
+          "pj": 5,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1866,7 +1866,7 @@
           "posicion": "",
           "nombre": "Francisco javier Barranco Gonzalez",
           "edad": 38,
-          "pj": 4,
+          "pj": 5,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1983,7 +1983,7 @@
           "edad": 22,
           "pj": 6,
           "goles": 0,
-          "amarillas": 0,
+          "amarillas": 1,
           "rojas": 0
         },
         {

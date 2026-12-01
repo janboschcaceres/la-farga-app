@@ -72,9 +72,14 @@ def partidos_de(tk):
             i += 1; continue
         f = fecha(tk[i]); i += 1
         campo = ""
-        if i < len(tk) and tk[i] == "-":  # - Campo - Pista Campo - Pista
-            campo = tk[i + 1]; pista = tk[i + 3]; i += 7
-            campo = f"{CAMPOS.get(campo, campo)} · {pista}"
+        if i < len(tk) and tk[i] == "-":
+            campo = tk[i + 1]
+            if i + 2 < len(tk) and tk[i + 2] == "-":  # - Campo - Pista Campo - Pista
+                pista = tk[i + 3]; i += 7
+                campo = f"{CAMPOS.get(campo, campo)} · {pista}"
+            else:  # sin pista (p.ej. aplazado): - Campo Campo
+                i += 3 if i + 2 < len(tk) and tk[i + 2] == campo else 2
+                campo = CAMPOS.get(campo, campo)
         vis = tk[i]; i += 1
         out.append({"local": loc, "visitante": vis, "gf": gf, "gc": gc, "estado": estado, "fecha": f, "hora": hora, "campo": campo})
     return out
