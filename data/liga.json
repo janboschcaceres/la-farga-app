@@ -4,23 +4,35 @@
   "grupo": "Viernes - B",
   "fase": "Primer Split",
   "fuente": "https://virtual.fundaciovalldor7.com/cornella-hospitalet-f7-es-26-27/equipo/4497",
-  "actualizado": "2026-12-01",
-  "actualizado_ts": "2026-12-01T09:14:59+00:00",
+  "actualizado": "2026-12-05",
+  "actualizado_ts": "2026-12-05T06:54:18+00:00",
   "clasificacion": [
     {
       "pos": 1,
-      "equipo": "Menuda Banda FC",
-      "pts": 14,
-      "pj": 7,
-      "g": 4,
-      "e": 2,
-      "p": 1,
-      "gf": 25,
-      "gc": 21,
-      "dg": 4
+      "equipo": "Gossos FC",
+      "pts": 16,
+      "pj": 9,
+      "g": 5,
+      "e": 1,
+      "p": 3,
+      "gf": 35,
+      "gc": 25,
+      "dg": 10
     },
     {
       "pos": 2,
+      "equipo": "Menuda Banda FC",
+      "pts": 14,
+      "pj": 8,
+      "g": 4,
+      "e": 2,
+      "p": 2,
+      "gf": 25,
+      "gc": 26,
+      "dg": -1
+    },
+    {
+      "pos": 3,
       "equipo": "Sin Fronteras FC",
       "pts": 14,
       "pj": 8,
@@ -32,7 +44,7 @@
       "dg": 11
     },
     {
-      "pos": 3,
+      "pos": 4,
       "equipo": "Los Calaveras",
       "pts": 13,
       "pj": 7,
@@ -42,18 +54,6 @@
       "gf": 27,
       "gc": 21,
       "dg": 6
-    },
-    {
-      "pos": 4,
-      "equipo": "Gossos FC",
-      "pts": 13,
-      "pj": 8,
-      "g": 4,
-      "e": 1,
-      "p": 3,
-      "gf": 30,
-      "gc": 25,
-      "dg": 5
     },
     {
       "pos": 5,
@@ -1060,11 +1060,11 @@
     {
       "local": "Gossos FC",
       "visitante": "Menuda Banda FC",
-      "gf": null,
-      "gc": null,
-      "estado": "pendiente",
+      "gf": "5",
+      "gc": "0",
+      "estado": "jugado",
       "fecha": "2026-12-04",
-      "hora": "22:30",
+      "hora": "",
       "campo": "UE Sant Ildefons (Cornellà) · F7 C2"
     },
     {
@@ -1199,6 +1199,132 @@
     }
   ],
   "rivales": {
+    "Gossos FC": {
+      "id": "4494",
+      "plantilla": [
+        {
+          "id": "v3",
+          "dorsal": "3",
+          "posicion": "Portero",
+          "nombre": "Alejandro Godoy Martínez",
+          "edad": 21,
+          "pj": 9,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v5",
+          "dorsal": "5",
+          "posicion": "Medio",
+          "nombre": "Isaac Huguet Cámara",
+          "edad": 22,
+          "pj": 9,
+          "goles": 4,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v7",
+          "dorsal": "7",
+          "posicion": "Carrilero",
+          "nombre": "Alejandro Comas Martínez",
+          "edad": 19,
+          "pj": 9,
+          "goles": 5,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v8",
+          "dorsal": "8",
+          "posicion": "Medio",
+          "nombre": "Miguel Angel Hernández Gutiérrez",
+          "edad": 19,
+          "pj": 8,
+          "goles": 4,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v9",
+          "dorsal": "9",
+          "posicion": "Medio",
+          "nombre": "Marc Torres Ruiz",
+          "edad": 20,
+          "pj": 8,
+          "goles": 7,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v10",
+          "dorsal": "10",
+          "posicion": "Carrilero",
+          "nombre": "Aleix Arnalte Aguilar",
+          "edad": 18,
+          "pj": 9,
+          "goles": 3,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v11",
+          "dorsal": "11",
+          "posicion": "Delantero",
+          "nombre": "Asier Llobet Benavente",
+          "edad": 19,
+          "pj": 8,
+          "goles": 3,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v21",
+          "dorsal": "21",
+          "posicion": "Delantero",
+          "nombre": "Gonzalo Dopeso Cantalejo",
+          "edad": 19,
+          "pj": 9,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v97",
+          "dorsal": "97",
+          "posicion": "Defensa",
+          "nombre": "Biel Huguet Camara",
+          "edad": 19,
+          "pj": 9,
+          "goles": 2,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v-",
+          "dorsal": "-",
+          "posicion": "Entrenador/a",
+          "nombre": "Adria Sánchez Borja",
+          "edad": 19,
+          "pj": 0,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v-",
+          "dorsal": "-",
+          "posicion": "Delegado/a",
+          "nombre": "Antonio Huguet Craywinckel",
+          "edad": 50,
+          "pj": 0,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ]
+    },
     "Menuda Banda FC": {
       "id": "3973",
       "plantilla": [
@@ -1208,7 +1334,7 @@
           "posicion": "",
           "nombre": "Ferran Abad Crusat",
           "edad": 37,
-          "pj": 5,
+          "pj": 6,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1219,7 +1345,7 @@
           "posicion": "",
           "nombre": "Ruben Lopez Sanchez",
           "edad": 38,
-          "pj": 6,
+          "pj": 7,
           "goles": 2,
           "amarillas": 1,
           "rojas": 0
@@ -1230,7 +1356,7 @@
           "posicion": "",
           "nombre": "Daniel Garcia Buxeda",
           "edad": 29,
-          "pj": 5,
+          "pj": 6,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1252,7 +1378,7 @@
           "posicion": "",
           "nombre": "Cristian Moya Elipe",
           "edad": 37,
-          "pj": 5,
+          "pj": 6,
           "goles": 2,
           "amarillas": 0,
           "rojas": 0
@@ -1262,7 +1388,7 @@
           "dorsal": "9",
           "posicion": "",
           "nombre": "Rafa Lorca Catalan",
-          "edad": 44,
+          "edad": 45,
           "pj": 4,
           "goles": 3,
           "amarillas": 0,
@@ -1285,7 +1411,7 @@
           "posicion": "",
           "nombre": "Xavi Lorca Carrasco",
           "edad": 24,
-          "pj": 6,
+          "pj": 7,
           "goles": 2,
           "amarillas": 0,
           "rojas": 0
@@ -1296,7 +1422,7 @@
           "posicion": "",
           "nombre": "Oriol Lorca catalán",
           "edad": 35,
-          "pj": 7,
+          "pj": 8,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1307,7 +1433,7 @@
           "posicion": "",
           "nombre": "Ismael Nadales Cordoba",
           "edad": 37,
-          "pj": 5,
+          "pj": 6,
           "goles": 2,
           "amarillas": 0,
           "rojas": 0
@@ -1318,7 +1444,7 @@
           "posicion": "",
           "nombre": "Cristofer Iniesta Rodríguez",
           "edad": 35,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1421,7 +1547,7 @@
           "dorsal": "10",
           "posicion": "Delantero",
           "nombre": "Alvaro Rojas Jura",
-          "edad": 20,
+          "edad": 21,
           "pj": 6,
           "goles": 11,
           "amarillas": 0,
@@ -1627,132 +1753,6 @@
           "edad": 55,
           "pj": 7,
           "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        }
-      ]
-    },
-    "Gossos FC": {
-      "id": "4494",
-      "plantilla": [
-        {
-          "id": "v3",
-          "dorsal": "3",
-          "posicion": "Portero",
-          "nombre": "Alejandro Godoy Martínez",
-          "edad": 21,
-          "pj": 8,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v5",
-          "dorsal": "5",
-          "posicion": "Medio",
-          "nombre": "Isaac Huguet Cámara",
-          "edad": 22,
-          "pj": 8,
-          "goles": 4,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v7",
-          "dorsal": "7",
-          "posicion": "Carrilero",
-          "nombre": "Alejandro Comas Martínez",
-          "edad": 19,
-          "pj": 8,
-          "goles": 5,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v8",
-          "dorsal": "8",
-          "posicion": "Medio",
-          "nombre": "Miguel Angel Hernández Gutiérrez",
-          "edad": 19,
-          "pj": 7,
-          "goles": 3,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v9",
-          "dorsal": "9",
-          "posicion": "Medio",
-          "nombre": "Marc Torres Ruiz",
-          "edad": 20,
-          "pj": 7,
-          "goles": 6,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v10",
-          "dorsal": "10",
-          "posicion": "Carrilero",
-          "nombre": "Aleix Arnalte Aguilar",
-          "edad": 18,
-          "pj": 8,
-          "goles": 3,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v11",
-          "dorsal": "11",
-          "posicion": "Delantero",
-          "nombre": "Asier Llobet Benavente",
-          "edad": 19,
-          "pj": 7,
-          "goles": 2,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v21",
-          "dorsal": "21",
-          "posicion": "Delantero",
-          "nombre": "Gonzalo Dopeso Cantalejo",
-          "edad": 19,
-          "pj": 8,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v97",
-          "dorsal": "97",
-          "posicion": "Defensa",
-          "nombre": "Biel Huguet Camara",
-          "edad": 19,
-          "pj": 8,
-          "goles": 2,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v-",
-          "dorsal": "-",
-          "posicion": "Entrenador/a",
-          "nombre": "Adria Sánchez Borja",
-          "edad": 19,
-          "pj": 0,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v-",
-          "dorsal": "-",
-          "posicion": "Delegado/a",
-          "nombre": "Antonio Huguet Craywinckel",
-          "edad": 50,
-          "pj": 0,
-          "goles": 0,
           "amarillas": 0,
           "rojas": 0
         }
