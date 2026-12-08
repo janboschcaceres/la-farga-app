@@ -4,8 +4,8 @@
   "grupo": "Viernes - B",
   "fase": "Primer Split",
   "fuente": "https://virtual.fundaciovalldor7.com/cornella-hospitalet-f7-es-26-27/equipo/4497",
-  "actualizado": "2026-12-05",
-  "actualizado_ts": "2026-12-05T06:54:18+00:00",
+  "actualizado": "2026-12-08",
+  "actualizado_ts": "2026-12-08T09:14:12+00:00",
   "clasificacion": [
     {
       "pos": 1,
@@ -35,13 +35,13 @@
       "pos": 3,
       "equipo": "Sin Fronteras FC",
       "pts": 14,
-      "pj": 8,
+      "pj": 9,
       "g": 4,
       "e": 2,
-      "p": 2,
-      "gf": 34,
-      "gc": 23,
-      "dg": 11
+      "p": 3,
+      "gf": 36,
+      "gc": 27,
+      "dg": 9
     },
     {
       "pos": 4,
@@ -58,14 +58,14 @@
     {
       "pos": 5,
       "equipo": "Almeda Veteranos",
-      "pts": 10,
-      "pj": 7,
-      "g": 3,
+      "pts": 13,
+      "pj": 8,
+      "g": 4,
       "e": 1,
       "p": 3,
-      "gf": 25,
-      "gc": 25,
-      "dg": 0
+      "gf": 29,
+      "gc": 27,
+      "dg": 2
     },
     {
       "pos": 6,
@@ -1050,11 +1050,11 @@
     {
       "local": "Sin Fronteras FC",
       "visitante": "Almeda Veteranos",
-      "gf": null,
-      "gc": null,
-      "estado": "pendiente",
+      "gf": "2",
+      "gc": "4",
+      "estado": "jugado",
       "fecha": "2026-12-04",
-      "hora": "22:25",
+      "hora": "",
       "campo": "CD Almeda (Cornellà) · F7 C2"
     },
     {
@@ -1471,7 +1471,7 @@
           "posicion": "Portero",
           "nombre": "Alex Palma Luque",
           "edad": 21,
-          "pj": 8,
+          "pj": 9,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1482,7 +1482,7 @@
           "posicion": "Defensa",
           "nombre": "Yeray García Fontanals",
           "edad": 20,
-          "pj": 8,
+          "pj": 9,
           "goles": 3,
           "amarillas": 0,
           "rojas": 0
@@ -1493,7 +1493,7 @@
           "posicion": "Defensa",
           "nombre": "Luis Ortiz Erazo",
           "edad": 21,
-          "pj": 7,
+          "pj": 8,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1504,7 +1504,7 @@
           "posicion": "Medio",
           "nombre": "Alex Fortuny Cabezas",
           "edad": 22,
-          "pj": 7,
+          "pj": 8,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1515,8 +1515,8 @@
           "posicion": "Defensa",
           "nombre": "Enrique Parrilla Serrano",
           "edad": 20,
-          "pj": 8,
-          "goles": 1,
+          "pj": 9,
+          "goles": 2,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1526,7 +1526,7 @@
           "posicion": "Defensa",
           "nombre": "Alex López Ventaja",
           "edad": 21,
-          "pj": 3,
+          "pj": 4,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1537,7 +1537,7 @@
           "posicion": "Delantero",
           "nombre": "Alan Smith risco",
           "edad": 21,
-          "pj": 8,
+          "pj": 9,
           "goles": 6,
           "amarillas": 0,
           "rojas": 0
@@ -1570,7 +1570,7 @@
           "posicion": "Defensa",
           "nombre": "Jose Maria Molina Denia",
           "edad": 21,
-          "pj": 7,
+          "pj": 8,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1581,7 +1581,7 @@
           "posicion": "Defensa",
           "nombre": "Pere Galofré Claret",
           "edad": 22,
-          "pj": 6,
+          "pj": 7,
           "goles": 2,
           "amarillas": 0,
           "rojas": 0
@@ -1603,8 +1603,8 @@
           "posicion": "Medio",
           "nombre": "Pau Cermeño Gomez",
           "edad": 20,
-          "pj": 5,
-          "goles": 2,
+          "pj": 6,
+          "goles": 3,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1767,7 +1767,7 @@
           "posicion": "Portero",
           "nombre": "Javier Fernández Valverde",
           "edad": 47,
-          "pj": 4,
+          "pj": 5,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1778,7 +1778,7 @@
           "posicion": "Carrilero",
           "nombre": "isma Gómez Perea",
           "edad": 50,
-          "pj": 5,
+          "pj": 6,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1789,7 +1789,7 @@
           "posicion": "",
           "nombre": "Oskar Aleixandre Haro",
           "edad": 56,
-          "pj": 5,
+          "pj": 6,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1800,8 +1800,8 @@
           "posicion": "Medio",
           "nombre": "Sergio Fuentes Moreno",
           "edad": 48,
-          "pj": 6,
-          "goles": 11,
+          "pj": 7,
+          "goles": 13,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1833,7 +1833,7 @@
           "posicion": "Medio",
           "nombre": "Cristian Pocostales Yuste",
           "edad": 39,
-          "pj": 6,
+          "pj": 7,
           "goles": 6,
           "amarillas": 0,
           "rojas": 0
@@ -1844,8 +1844,8 @@
           "posicion": "Medio",
           "nombre": "Juan Pablo Cortés Mossello",
           "edad": 31,
-          "pj": 3,
-          "goles": 0,
+          "pj": 4,
+          "goles": 1,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1855,7 +1855,7 @@
           "posicion": "",
           "nombre": "jose antonio ruiz Pecho",
           "edad": 50,
-          "pj": 5,
+          "pj": 6,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1877,8 +1877,8 @@
           "posicion": "",
           "nombre": "Joaquin Carbonell Guijaro",
           "edad": 53,
-          "pj": 3,
-          "goles": 0,
+          "pj": 4,
+          "goles": 1,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1899,7 +1899,7 @@
           "posicion": "",
           "nombre": "renzo omar pintado",
           "edad": null,
-          "pj": 3,
+          "pj": 4,
           "goles": 0,
           "amarillas": 1,
           "rojas": 0
