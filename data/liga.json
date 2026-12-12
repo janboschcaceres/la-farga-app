@@ -4,11 +4,35 @@
   "grupo": "Viernes - B",
   "fase": "Primer Split",
   "fuente": "https://virtual.fundaciovalldor7.com/cornella-hospitalet-f7-es-26-27/equipo/4497",
-  "actualizado": "2026-12-08",
-  "actualizado_ts": "2026-12-08T09:14:12+00:00",
+  "actualizado": "2026-12-12",
+  "actualizado_ts": "2026-12-12T06:54:15+00:00",
   "clasificacion": [
     {
       "pos": 1,
+      "equipo": "Sin Fronteras FC",
+      "pts": 17,
+      "pj": 10,
+      "g": 5,
+      "e": 2,
+      "p": 3,
+      "gf": 41,
+      "gc": 31,
+      "dg": 10
+    },
+    {
+      "pos": 2,
+      "equipo": "Los Calaveras",
+      "pts": 16,
+      "pj": 8,
+      "g": 5,
+      "e": 1,
+      "p": 2,
+      "gf": 32,
+      "gc": 25,
+      "dg": 7
+    },
+    {
+      "pos": 3,
       "equipo": "Gossos FC",
       "pts": 16,
       "pj": 9,
@@ -20,76 +44,52 @@
       "dg": 10
     },
     {
-      "pos": 2,
+      "pos": 4,
       "equipo": "Menuda Banda FC",
-      "pts": 14,
-      "pj": 8,
-      "g": 4,
-      "e": 2,
-      "p": 2,
-      "gf": 25,
-      "gc": 26,
-      "dg": -1
-    },
-    {
-      "pos": 3,
-      "equipo": "Sin Fronteras FC",
       "pts": 14,
       "pj": 9,
       "g": 4,
       "e": 2,
       "p": 3,
-      "gf": 36,
-      "gc": 27,
-      "dg": 9
-    },
-    {
-      "pos": 4,
-      "equipo": "Los Calaveras",
-      "pts": 13,
-      "pj": 7,
-      "g": 4,
-      "e": 1,
-      "p": 2,
-      "gf": 27,
-      "gc": 21,
-      "dg": 6
+      "gf": 29,
+      "gc": 31,
+      "dg": -2
     },
     {
       "pos": 5,
       "equipo": "Almeda Veteranos",
       "pts": 13,
-      "pj": 8,
+      "pj": 9,
       "g": 4,
       "e": 1,
-      "p": 3,
-      "gf": 29,
-      "gc": 27,
-      "dg": 2
+      "p": 4,
+      "gf": 33,
+      "gc": 32,
+      "dg": 1
     },
     {
       "pos": 6,
       "equipo": "La Farga FC",
-      "pts": 6,
-      "pj": 7,
-      "g": 1,
+      "pts": 9,
+      "pj": 8,
+      "g": 2,
       "e": 3,
       "p": 3,
-      "gf": 14,
+      "gf": 20,
       "gc": 14,
-      "dg": 0
+      "dg": 6
     },
     {
       "pos": 7,
       "equipo": "Bolivia Dortmund",
       "pts": 3,
-      "pj": 8,
+      "pj": 9,
       "g": 1,
       "e": 0,
-      "p": 7,
+      "p": 8,
       "gf": 9,
-      "gc": 35,
-      "dg": -26
+      "gc": 41,
+      "dg": -32
     }
   ],
   "plantilla": [
@@ -99,7 +99,7 @@
       "posicion": "Carrilero",
       "nombre": "Igor Chantler Chornet",
       "edad": 21,
-      "pj": 5,
+      "pj": 6,
       "goles": 1,
       "amarillas": 0,
       "rojas": 0,
@@ -112,8 +112,8 @@
       "posicion": "Medio",
       "nombre": "Victor Benito Díaz",
       "edad": 21,
-      "pj": 7,
-      "goles": 0,
+      "pj": 8,
+      "goles": 1,
       "amarillas": 0,
       "rojas": 0,
       "apodo": "BENITO",
@@ -125,7 +125,7 @@
       "posicion": "Medio",
       "nombre": "Joan López Monreal",
       "edad": 21,
-      "pj": 7,
+      "pj": 8,
       "goles": 1,
       "amarillas": 0,
       "rojas": 0,
@@ -138,8 +138,8 @@
       "posicion": "Delantero",
       "nombre": "Marcel Rebollar Osuna",
       "edad": 21,
-      "pj": 7,
-      "goles": 2,
+      "pj": 8,
+      "goles": 4,
       "amarillas": 0,
       "rojas": 0,
       "apodo": "MARCELO",
@@ -151,8 +151,8 @@
       "posicion": "Medio",
       "nombre": "Jan Bosch Caceres",
       "edad": 21,
-      "pj": 7,
-      "goles": 1,
+      "pj": 8,
+      "goles": 4,
       "amarillas": 0,
       "rojas": 0,
       "apodo": "BLXDY",
@@ -164,7 +164,7 @@
       "posicion": "Portero",
       "nombre": "Biel Gilavert Garcia",
       "edad": 21,
-      "pj": 6,
+      "pj": 7,
       "goles": 0,
       "amarillas": 0,
       "rojas": 0,
@@ -177,7 +177,7 @@
       "posicion": "Carrilero",
       "nombre": "Unai Aixeres Brugat Brugat",
       "edad": 21,
-      "pj": 7,
+      "pj": 8,
       "goles": 1,
       "amarillas": 0,
       "rojas": 0,
@@ -203,7 +203,7 @@
       "posicion": "Carrilero",
       "nombre": "Ferran Baltà Poll",
       "edad": 21,
-      "pj": 4,
+      "pj": 5,
       "goles": 0,
       "amarillas": 0,
       "rojas": 0,
@@ -229,7 +229,7 @@
       "posicion": "Delantero",
       "nombre": "Joel López Gómez",
       "edad": 21,
-      "pj": 7,
+      "pj": 8,
       "goles": 4,
       "amarillas": 0,
       "rojas": 0,
@@ -738,12 +738,92 @@
       "rival": "Bolivia Dortmund",
       "local": true,
       "fecha": "2026-12-11",
-      "hora": "22:30",
-      "campo": "UE Sant Ildefons (Cornellà) · F7 C1",
-      "estado": "pendiente",
-      "gf": null,
-      "gc": null,
-      "acta": "113636"
+      "hora": "",
+      "campo": "CD Almeda (Cornellà) · F7 C1",
+      "estado": "jugado",
+      "gf": "6",
+      "gc": "0",
+      "acta": "113636",
+      "eventos_web": [
+        {
+          "min": "5",
+          "lado": "local",
+          "jugador": "Marcel Rebollar",
+          "tipo": "gol",
+          "nuestro": true,
+          "jugador_id": "v10"
+        },
+        {
+          "min": "30",
+          "lado": "local",
+          "jugador": "Victor Benito",
+          "tipo": "gol",
+          "nuestro": true,
+          "jugador_id": "v6"
+        },
+        {
+          "min": "31",
+          "lado": "local",
+          "jugador": "Marcel Rebollar",
+          "tipo": "gol",
+          "nuestro": true,
+          "jugador_id": "v10"
+        },
+        {
+          "min": "34",
+          "lado": "local",
+          "jugador": "Jan Bosch",
+          "tipo": "gol",
+          "nuestro": true,
+          "jugador_id": "v11"
+        },
+        {
+          "min": "40",
+          "lado": "local",
+          "jugador": "Jan Bosch",
+          "tipo": "gol",
+          "nuestro": true,
+          "jugador_id": "v11"
+        },
+        {
+          "min": "43",
+          "lado": "local",
+          "jugador": "Jan Bosch",
+          "tipo": "gol",
+          "nuestro": true,
+          "jugador_id": "v11"
+        }
+      ],
+      "convocados": [
+        "Igor Chantler",
+        "Victor Benito",
+        "Joan López",
+        "Marcel Rebollar",
+        "Jan Bosch",
+        "Biel Gilavert",
+        "Unai Aixeres Brugat",
+        "Ferran Baltà",
+        "Joel López"
+      ],
+      "no_juegan": [
+        "Adria Pastor",
+        "Jefersson David Mendoza"
+      ],
+      "rival_alineacion": [
+        "Aarón Padilla",
+        "Alex Rodríguez",
+        "Fran Torres",
+        "Pau Calpe",
+        "Alejandro Herrero",
+        "Carlos Barriga",
+        "Erik González",
+        "Adrián Sánchez",
+        "Adrià León",
+        "Pablo Jiménez",
+        "Alex Villalba",
+        "Luis Fernando Vasquez",
+        "Iago Rodríguez"
+      ]
     },
     {
       "id": "j13",
@@ -1078,34 +1158,34 @@
       "campo": "UE Sant Ildefons (Cornellà)"
     },
     {
-      "local": "Almeda Veteranos",
-      "visitante": "Los Calaveras",
-      "gf": null,
-      "gc": null,
-      "estado": "pendiente",
+      "local": "Menuda Banda FC",
+      "visitante": "Sin Fronteras FC",
+      "gf": "4",
+      "gc": "5",
+      "estado": "jugado",
       "fecha": "2026-12-11",
-      "hora": "22:25",
-      "campo": "CD Almeda (Cornellà) · F7 C2"
+      "hora": "",
+      "campo": "Promosportive (L'Hospitalet) · F7 C1"
     },
     {
       "local": "La Farga FC",
       "visitante": "Bolivia Dortmund",
-      "gf": null,
-      "gc": null,
-      "estado": "pendiente",
+      "gf": "6",
+      "gc": "0",
+      "estado": "jugado",
       "fecha": "2026-12-11",
-      "hora": "22:30",
-      "campo": "UE Sant Ildefons (Cornellà) · F7 C1"
+      "hora": "",
+      "campo": "CD Almeda (Cornellà) · F7 C1"
     },
     {
-      "local": "Menuda Banda FC",
-      "visitante": "Sin Fronteras FC",
-      "gf": null,
-      "gc": null,
-      "estado": "pendiente",
+      "local": "Almeda Veteranos",
+      "visitante": "Los Calaveras",
+      "gf": "4",
+      "gc": "5",
+      "estado": "jugado",
       "fecha": "2026-12-11",
-      "hora": "22:30",
-      "campo": "UE Sant Ildefons (Cornellà) · F7 C2"
+      "hora": "",
+      "campo": "CD Almeda (Cornellà) · F7 C2"
     },
     {
       "local": "Bolivia Dortmund",
@@ -1199,6 +1279,302 @@
     }
   ],
   "rivales": {
+    "Sin Fronteras FC": {
+      "id": "4535",
+      "plantilla": [
+        {
+          "id": "v1",
+          "dorsal": "1",
+          "posicion": "Portero",
+          "nombre": "Alex Palma Luque",
+          "edad": 21,
+          "pj": 10,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v4",
+          "dorsal": "4",
+          "posicion": "Defensa",
+          "nombre": "Yeray García Fontanals",
+          "edad": 20,
+          "pj": 10,
+          "goles": 3,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v5",
+          "dorsal": "5",
+          "posicion": "Defensa",
+          "nombre": "Luis Ortiz Erazo",
+          "edad": 21,
+          "pj": 9,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v6",
+          "dorsal": "6",
+          "posicion": "Medio",
+          "nombre": "Alex Fortuny Cabezas",
+          "edad": 22,
+          "pj": 8,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v7",
+          "dorsal": "7",
+          "posicion": "Defensa",
+          "nombre": "Enrique Parrilla Serrano",
+          "edad": 20,
+          "pj": 10,
+          "goles": 2,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v8",
+          "dorsal": "8",
+          "posicion": "Defensa",
+          "nombre": "Alex López Ventaja",
+          "edad": 21,
+          "pj": 4,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v9",
+          "dorsal": "9",
+          "posicion": "Delantero",
+          "nombre": "Alan Smith risco",
+          "edad": 21,
+          "pj": 10,
+          "goles": 6,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v10",
+          "dorsal": "10",
+          "posicion": "Delantero",
+          "nombre": "Alvaro Rojas Jura",
+          "edad": 21,
+          "pj": 7,
+          "goles": 14,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v11",
+          "dorsal": "11",
+          "posicion": "Medio",
+          "nombre": "Alex Garrido Valero",
+          "edad": 22,
+          "pj": 8,
+          "goles": 4,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v14",
+          "dorsal": "14",
+          "posicion": "Defensa",
+          "nombre": "Jose Maria Molina Denia",
+          "edad": 21,
+          "pj": 9,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v19",
+          "dorsal": "19",
+          "posicion": "Defensa",
+          "nombre": "Pere Galofré Claret",
+          "edad": 22,
+          "pj": 7,
+          "goles": 2,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v23",
+          "dorsal": "23",
+          "posicion": "Medio",
+          "nombre": "Iker Bocanegra Garcia",
+          "edad": 21,
+          "pj": 4,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v30",
+          "dorsal": "30",
+          "posicion": "Medio",
+          "nombre": "Pau Cermeño Gomez",
+          "edad": 20,
+          "pj": 7,
+          "goles": 3,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v-",
+          "dorsal": "-",
+          "posicion": "Entrenador/a",
+          "nombre": "Arnau Jorge Esteban",
+          "edad": 21,
+          "pj": 0,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v-",
+          "dorsal": "-",
+          "posicion": "Entrenador/a",
+          "nombre": "Pau Tello Velasco",
+          "edad": 21,
+          "pj": 0,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ]
+    },
+    "Los Calaveras": {
+      "id": "298",
+      "plantilla": [
+        {
+          "id": "v1",
+          "dorsal": "1",
+          "posicion": "Portero",
+          "nombre": "Ian Perez Artis",
+          "edad": null,
+          "pj": 8,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v2",
+          "dorsal": "2",
+          "posicion": "Defensa",
+          "nombre": "Mauro Cordova Orellana",
+          "edad": null,
+          "pj": 7,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v4",
+          "dorsal": "4",
+          "posicion": "Defensa",
+          "nombre": "David ventura Garrancho",
+          "edad": 55,
+          "pj": 5,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v8",
+          "dorsal": "8",
+          "posicion": "Medio",
+          "nombre": "Carlos Sanz Moreno",
+          "edad": 49,
+          "pj": 5,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v9",
+          "dorsal": "9",
+          "posicion": "Medio",
+          "nombre": "Luis Silva Ribera",
+          "edad": 44,
+          "pj": 5,
+          "goles": 6,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v12",
+          "dorsal": "12",
+          "posicion": "Delantero",
+          "nombre": "Cristobal Cabeza Farran",
+          "edad": null,
+          "pj": 5,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v15",
+          "dorsal": "15",
+          "posicion": "Medio",
+          "nombre": "Ivan Gomez Garcia",
+          "edad": 27,
+          "pj": 6,
+          "goles": 10,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v16",
+          "dorsal": "16",
+          "posicion": "Medio",
+          "nombre": "Pera Valcarcel Fernandez",
+          "edad": 48,
+          "pj": 5,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v17",
+          "dorsal": "17",
+          "posicion": "Defensa",
+          "nombre": "Francisco Ludeña Luque",
+          "edad": 34,
+          "pj": 0,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v18",
+          "dorsal": "18",
+          "posicion": "Medio",
+          "nombre": "Mario Romo Morales",
+          "edad": null,
+          "pj": 8,
+          "goles": 4,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v69",
+          "dorsal": "69",
+          "posicion": "Delantero",
+          "nombre": "Javier Perez Simo",
+          "edad": 55,
+          "pj": 8,
+          "goles": 2,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ]
+    },
     "Gossos FC": {
       "id": "4494",
       "plantilla": [
@@ -1334,7 +1710,7 @@
           "posicion": "",
           "nombre": "Ferran Abad Crusat",
           "edad": 37,
-          "pj": 6,
+          "pj": 7,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1345,10 +1721,10 @@
           "posicion": "",
           "nombre": "Ruben Lopez Sanchez",
           "edad": 38,
-          "pj": 7,
-          "goles": 2,
+          "pj": 8,
+          "goles": 3,
           "amarillas": 1,
-          "rojas": 0
+          "rojas": 1
         },
         {
           "id": "v6",
@@ -1356,7 +1732,7 @@
           "posicion": "",
           "nombre": "Daniel Garcia Buxeda",
           "edad": 29,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1367,7 +1743,7 @@
           "posicion": "",
           "nombre": "Fernando Cabezas Collado",
           "edad": 39,
-          "pj": 6,
+          "pj": 7,
           "goles": 8,
           "amarillas": 1,
           "rojas": 0
@@ -1378,8 +1754,8 @@
           "posicion": "",
           "nombre": "Cristian Moya Elipe",
           "edad": 37,
-          "pj": 6,
-          "goles": 2,
+          "pj": 7,
+          "goles": 3,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1389,8 +1765,8 @@
           "posicion": "",
           "nombre": "Rafa Lorca Catalan",
           "edad": 45,
-          "pj": 4,
-          "goles": 3,
+          "pj": 5,
+          "goles": 4,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1422,7 +1798,7 @@
           "posicion": "",
           "nombre": "Oriol Lorca catalán",
           "edad": 35,
-          "pj": 8,
+          "pj": 9,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1433,8 +1809,8 @@
           "posicion": "",
           "nombre": "Ismael Nadales Cordoba",
           "edad": 37,
-          "pj": 6,
-          "goles": 2,
+          "pj": 7,
+          "goles": 3,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1443,8 +1819,8 @@
           "dorsal": "20",
           "posicion": "",
           "nombre": "Cristofer Iniesta Rodríguez",
-          "edad": 35,
-          "pj": 7,
+          "edad": 36,
+          "pj": 8,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1462,302 +1838,6 @@
         }
       ]
     },
-    "Sin Fronteras FC": {
-      "id": "4535",
-      "plantilla": [
-        {
-          "id": "v1",
-          "dorsal": "1",
-          "posicion": "Portero",
-          "nombre": "Alex Palma Luque",
-          "edad": 21,
-          "pj": 9,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v4",
-          "dorsal": "4",
-          "posicion": "Defensa",
-          "nombre": "Yeray García Fontanals",
-          "edad": 20,
-          "pj": 9,
-          "goles": 3,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v5",
-          "dorsal": "5",
-          "posicion": "Defensa",
-          "nombre": "Luis Ortiz Erazo",
-          "edad": 21,
-          "pj": 8,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v6",
-          "dorsal": "6",
-          "posicion": "Medio",
-          "nombre": "Alex Fortuny Cabezas",
-          "edad": 22,
-          "pj": 8,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v7",
-          "dorsal": "7",
-          "posicion": "Defensa",
-          "nombre": "Enrique Parrilla Serrano",
-          "edad": 20,
-          "pj": 9,
-          "goles": 2,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v8",
-          "dorsal": "8",
-          "posicion": "Defensa",
-          "nombre": "Alex López Ventaja",
-          "edad": 21,
-          "pj": 4,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v9",
-          "dorsal": "9",
-          "posicion": "Delantero",
-          "nombre": "Alan Smith risco",
-          "edad": 21,
-          "pj": 9,
-          "goles": 6,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v10",
-          "dorsal": "10",
-          "posicion": "Delantero",
-          "nombre": "Alvaro Rojas Jura",
-          "edad": 21,
-          "pj": 6,
-          "goles": 11,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v11",
-          "dorsal": "11",
-          "posicion": "Medio",
-          "nombre": "Alex Garrido Valero",
-          "edad": 22,
-          "pj": 7,
-          "goles": 4,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v14",
-          "dorsal": "14",
-          "posicion": "Defensa",
-          "nombre": "Jose Maria Molina Denia",
-          "edad": 21,
-          "pj": 8,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v19",
-          "dorsal": "19",
-          "posicion": "Defensa",
-          "nombre": "Pere Galofré Claret",
-          "edad": 22,
-          "pj": 7,
-          "goles": 2,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v23",
-          "dorsal": "23",
-          "posicion": "Medio",
-          "nombre": "Iker Bocanegra Garcia",
-          "edad": 21,
-          "pj": 4,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v30",
-          "dorsal": "30",
-          "posicion": "Medio",
-          "nombre": "Pau Cermeño Gomez",
-          "edad": 20,
-          "pj": 6,
-          "goles": 3,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v-",
-          "dorsal": "-",
-          "posicion": "Entrenador/a",
-          "nombre": "Arnau Jorge Esteban",
-          "edad": 21,
-          "pj": 0,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v-",
-          "dorsal": "-",
-          "posicion": "Entrenador/a",
-          "nombre": "Pau Tello Velasco",
-          "edad": 21,
-          "pj": 0,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        }
-      ]
-    },
-    "Los Calaveras": {
-      "id": "298",
-      "plantilla": [
-        {
-          "id": "v1",
-          "dorsal": "1",
-          "posicion": "Portero",
-          "nombre": "Ian Perez Artis",
-          "edad": null,
-          "pj": 7,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v2",
-          "dorsal": "2",
-          "posicion": "Defensa",
-          "nombre": "Mauro Cordova Orellana",
-          "edad": null,
-          "pj": 6,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v4",
-          "dorsal": "4",
-          "posicion": "Defensa",
-          "nombre": "David ventura Garrancho",
-          "edad": 55,
-          "pj": 5,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v8",
-          "dorsal": "8",
-          "posicion": "Medio",
-          "nombre": "Carlos Sanz Moreno",
-          "edad": 49,
-          "pj": 4,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v9",
-          "dorsal": "9",
-          "posicion": "Medio",
-          "nombre": "Luis Silva Ribera",
-          "edad": 44,
-          "pj": 5,
-          "goles": 6,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v12",
-          "dorsal": "12",
-          "posicion": "Delantero",
-          "nombre": "Cristobal Cabeza Farran",
-          "edad": null,
-          "pj": 4,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v15",
-          "dorsal": "15",
-          "posicion": "Medio",
-          "nombre": "Ivan Gomez Garcia",
-          "edad": 27,
-          "pj": 5,
-          "goles": 10,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v16",
-          "dorsal": "16",
-          "posicion": "Medio",
-          "nombre": "Pera Valcarcel Fernandez",
-          "edad": 48,
-          "pj": 5,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v17",
-          "dorsal": "17",
-          "posicion": "Defensa",
-          "nombre": "Francisco Ludeña Luque",
-          "edad": 34,
-          "pj": 0,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v18",
-          "dorsal": "18",
-          "posicion": "Medio",
-          "nombre": "Mario Romo Morales",
-          "edad": null,
-          "pj": 7,
-          "goles": 3,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v69",
-          "dorsal": "69",
-          "posicion": "Delantero",
-          "nombre": "Javier Perez Simo",
-          "edad": 55,
-          "pj": 7,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        }
-      ]
-    },
     "Almeda Veteranos": {
       "id": "4675",
       "plantilla": [
@@ -1767,7 +1847,7 @@
           "posicion": "Portero",
           "nombre": "Javier Fernández Valverde",
           "edad": 47,
-          "pj": 5,
+          "pj": 6,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1778,7 +1858,7 @@
           "posicion": "Carrilero",
           "nombre": "isma Gómez Perea",
           "edad": 50,
-          "pj": 6,
+          "pj": 7,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1789,7 +1869,7 @@
           "posicion": "",
           "nombre": "Oskar Aleixandre Haro",
           "edad": 56,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1800,8 +1880,8 @@
           "posicion": "Medio",
           "nombre": "Sergio Fuentes Moreno",
           "edad": 48,
-          "pj": 7,
-          "goles": 13,
+          "pj": 8,
+          "goles": 14,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1833,8 +1913,8 @@
           "posicion": "Medio",
           "nombre": "Cristian Pocostales Yuste",
           "edad": 39,
-          "pj": 7,
-          "goles": 6,
+          "pj": 8,
+          "goles": 8,
           "amarillas": 0,
           "rojas": 0
         },
@@ -1844,7 +1924,7 @@
           "posicion": "Medio",
           "nombre": "Juan Pablo Cortés Mossello",
           "edad": 31,
-          "pj": 4,
+          "pj": 5,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1866,7 +1946,7 @@
           "posicion": "",
           "nombre": "Francisco javier Barranco Gonzalez",
           "edad": 38,
-          "pj": 5,
+          "pj": 6,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1877,7 +1957,7 @@
           "posicion": "",
           "nombre": "Joaquin Carbonell Guijaro",
           "edad": 53,
-          "pj": 4,
+          "pj": 5,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -1888,7 +1968,7 @@
           "posicion": "",
           "nombre": "oriol mansilla de frutos",
           "edad": 46,
-          "pj": 3,
+          "pj": 4,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1899,10 +1979,10 @@
           "posicion": "",
           "nombre": "renzo omar pintado",
           "edad": null,
-          "pj": 4,
+          "pj": 5,
           "goles": 0,
           "amarillas": 1,
-          "rojas": 0
+          "rojas": 1
         },
         {
           "id": "v-",
@@ -1926,7 +2006,7 @@
           "posicion": "Defensa",
           "nombre": "Aarón Padilla Grajeda",
           "edad": 21,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1937,7 +2017,7 @@
           "posicion": "Medio",
           "nombre": "Alex Rodríguez Bejarano",
           "edad": 22,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1948,7 +2028,7 @@
           "posicion": "Medio",
           "nombre": "Fran Torres Pereyra",
           "edad": 22,
-          "pj": 7,
+          "pj": 8,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1959,7 +2039,7 @@
           "posicion": "Medio",
           "nombre": "Pau Calpe Tomé",
           "edad": 22,
-          "pj": 7,
+          "pj": 8,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1970,7 +2050,7 @@
           "posicion": "Defensa",
           "nombre": "Alejandro Herrero Terrero",
           "edad": 22,
-          "pj": 7,
+          "pj": 8,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -1981,7 +2061,7 @@
           "posicion": "Medio",
           "nombre": "Carlos Barriga Arqué",
           "edad": 22,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 1,
           "rojas": 0
@@ -1992,7 +2072,7 @@
           "posicion": "Medio",
           "nombre": "Erik González Andreu",
           "edad": 22,
-          "pj": 7,
+          "pj": 8,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -2014,7 +2094,7 @@
           "posicion": "Medio",
           "nombre": "Adrián Sánchez Rivas",
           "edad": 22,
-          "pj": 6,
+          "pj": 7,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2025,7 +2105,7 @@
           "posicion": "Medio",
           "nombre": "Adrià León Aris",
           "edad": 23,
-          "pj": 6,
+          "pj": 7,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -2036,7 +2116,7 @@
           "posicion": "Portero",
           "nombre": "Pablo Jiménez Prieto",
           "edad": 23,
-          "pj": 7,
+          "pj": 8,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2047,7 +2127,7 @@
           "posicion": "Delantero",
           "nombre": "Alex Villalba Zarcero",
           "edad": 21,
-          "pj": 6,
+          "pj": 7,
           "goles": 2,
           "amarillas": 0,
           "rojas": 0
@@ -2058,7 +2138,7 @@
           "posicion": "Delantero",
           "nombre": "Luis Fernando Vasquez Honor",
           "edad": 22,
-          "pj": 8,
+          "pj": 9,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2069,7 +2149,7 @@
           "posicion": "Defensa",
           "nombre": "Iago Rodríguez Domínguez",
           "edad": 22,
-          "pj": 6,
+          "pj": 7,
           "goles": 2,
           "amarillas": 0,
           "rojas": 0
