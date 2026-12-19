@@ -4,8 +4,8 @@
   "grupo": "Viernes - B",
   "fase": "Primer Split",
   "fuente": "https://virtual.fundaciovalldor7.com/cornella-hospitalet-f7-es-26-27/equipo/4497",
-  "actualizado": "2026-12-15",
-  "actualizado_ts": "2026-12-15T09:14:31+00:00",
+  "actualizado": "2026-12-19",
+  "actualizado_ts": "2026-12-19T06:54:19+00:00",
   "clasificacion": [
     {
       "pos": 1,
@@ -45,6 +45,18 @@
     },
     {
       "pos": 4,
+      "equipo": "Almeda Veteranos",
+      "pts": 16,
+      "pj": 10,
+      "g": 5,
+      "e": 1,
+      "p": 4,
+      "gf": 37,
+      "gc": 35,
+      "dg": 2
+    },
+    {
+      "pos": 5,
       "equipo": "Menuda Banda FC",
       "pts": 14,
       "pj": 9,
@@ -54,18 +66,6 @@
       "gf": 29,
       "gc": 31,
       "dg": -2
-    },
-    {
-      "pos": 5,
-      "equipo": "Almeda Veteranos",
-      "pts": 13,
-      "pj": 9,
-      "g": 4,
-      "e": 1,
-      "p": 4,
-      "gf": 33,
-      "gc": 32,
-      "dg": 1
     },
     {
       "pos": 6,
@@ -83,13 +83,13 @@
       "pos": 7,
       "equipo": "Bolivia Dortmund",
       "pts": 3,
-      "pj": 9,
+      "pj": 10,
       "g": 1,
       "e": 0,
-      "p": 8,
-      "gf": 9,
-      "gc": 41,
-      "dg": -32
+      "p": 9,
+      "gf": 12,
+      "gc": 45,
+      "dg": -33
     }
   ],
   "plantilla": [
@@ -465,19 +465,6 @@
       ]
     },
     {
-      "id": "j6",
-      "jornada": 6,
-      "rival": "Almeda Veteranos",
-      "local": true,
-      "fecha": "2026-11-06",
-      "hora": "",
-      "campo": "CD Almeda (Cornellà) · F7 C2",
-      "estado": "aplazado",
-      "gf": null,
-      "gc": null,
-      "acta": "113616"
-    },
-    {
       "id": "j7",
       "jornada": 7,
       "rival": "Menuda Banda FC",
@@ -720,19 +707,6 @@
       ]
     },
     {
-      "id": "j10",
-      "jornada": 10,
-      "rival": "Los Calaveras",
-      "local": false,
-      "fecha": "2026-12-04",
-      "hora": "",
-      "campo": "UE Sant Ildefons (Cornellà)",
-      "estado": "aplazado",
-      "gf": null,
-      "gc": null,
-      "acta": "113631"
-    },
-    {
       "id": "j11",
       "jornada": 11,
       "rival": "Bolivia Dortmund",
@@ -850,6 +824,32 @@
       "gf": null,
       "gc": null,
       "acta": "113647"
+    },
+    {
+      "id": "j10",
+      "jornada": 10,
+      "rival": "Los Calaveras",
+      "local": false,
+      "fecha": "2027-01-22",
+      "hora": "23:15",
+      "campo": "CD Almeda (Cornellà) · F7 C1",
+      "estado": "pendiente",
+      "gf": null,
+      "gc": null,
+      "acta": "113631"
+    },
+    {
+      "id": "j6",
+      "jornada": 6,
+      "rival": "Almeda Veteranos",
+      "local": true,
+      "fecha": "2027-01-29",
+      "hora": "22:25",
+      "campo": "CD Almeda (Cornellà) · F7 C2",
+      "estado": "pendiente",
+      "gf": null,
+      "gc": null,
+      "acta": "113616"
     }
   ],
   "descansos": [
@@ -1008,16 +1008,6 @@
       "campo": "CD Almeda (Cornellà) · F7 C1"
     },
     {
-      "local": "La Farga FC",
-      "visitante": "Almeda Veteranos",
-      "gf": null,
-      "gc": null,
-      "estado": "aplazado",
-      "fecha": "2026-11-06",
-      "hora": "",
-      "campo": "CD Almeda (Cornellà) · F7 C2"
-    },
-    {
       "local": "Los Calaveras",
       "visitante": "Gossos FC",
       "gf": "6",
@@ -1148,16 +1138,6 @@
       "campo": "UE Sant Ildefons (Cornellà) · F7 C2"
     },
     {
-      "local": "Los Calaveras",
-      "visitante": "La Farga FC",
-      "gf": null,
-      "gc": null,
-      "estado": "aplazado",
-      "fecha": "2026-12-04",
-      "hora": "",
-      "campo": "UE Sant Ildefons (Cornellà)"
-    },
-    {
       "local": "Menuda Banda FC",
       "visitante": "Sin Fronteras FC",
       "gf": "4",
@@ -1190,11 +1170,11 @@
     {
       "local": "Bolivia Dortmund",
       "visitante": "Almeda Veteranos",
-      "gf": null,
-      "gc": null,
-      "estado": "pendiente",
+      "gf": "3",
+      "gc": "4",
+      "estado": "jugado",
       "fecha": "2026-12-18",
-      "hora": "22:25",
+      "hora": "",
       "campo": "CD Almeda (Cornellà) · F7 C2"
     },
     {
@@ -1204,18 +1184,8 @@
       "gc": null,
       "estado": "pendiente",
       "fecha": "2026-12-18",
-      "hora": "22:30",
-      "campo": "UE Sant Ildefons (Cornellà) · F7 C2"
-    },
-    {
-      "local": "Los Calaveras",
-      "visitante": "Menuda Banda FC",
-      "gf": null,
-      "gc": null,
-      "estado": "aplazado",
-      "fecha": "2026-12-18",
-      "hora": "",
-      "campo": "UE Sant Ildefons (Cornellà)"
+      "hora": "23:15",
+      "campo": "CD Almeda (Cornellà) · F7 C1"
     },
     {
       "local": "Almeda Veteranos",
@@ -1276,6 +1246,36 @@
       "fecha": "2027-01-15",
       "hora": "23:00",
       "campo": "Promosportive (L'Hospitalet) · F7 C1"
+    },
+    {
+      "local": "Los Calaveras",
+      "visitante": "La Farga FC",
+      "gf": null,
+      "gc": null,
+      "estado": "pendiente",
+      "fecha": "2027-01-22",
+      "hora": "23:15",
+      "campo": "CD Almeda (Cornellà) · F7 C1"
+    },
+    {
+      "local": "Los Calaveras",
+      "visitante": "Menuda Banda FC",
+      "gf": null,
+      "gc": null,
+      "estado": "pendiente",
+      "fecha": "2027-01-29",
+      "hora": "22:15",
+      "campo": "CD Almeda (Cornellà) · F7 C1"
+    },
+    {
+      "local": "La Farga FC",
+      "visitante": "Almeda Veteranos",
+      "gf": null,
+      "gc": null,
+      "estado": "pendiente",
+      "fecha": "2027-01-29",
+      "hora": "22:25",
+      "campo": "CD Almeda (Cornellà) · F7 C2"
     }
   ],
   "rivales": {
@@ -1572,6 +1572,17 @@
           "goles": 2,
           "amarillas": 0,
           "rojas": 0
+        },
+        {
+          "id": "v-",
+          "dorsal": "-",
+          "posicion": "Entrenador/a",
+          "nombre": "Jose Rafael Jimenez Postigo",
+          "edad": 60,
+          "pj": 0,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
         }
       ]
     },
@@ -1694,6 +1705,165 @@
           "posicion": "Delegado/a",
           "nombre": "Antonio Huguet Craywinckel",
           "edad": 50,
+          "pj": 0,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        }
+      ]
+    },
+    "Almeda Veteranos": {
+      "id": "4675",
+      "plantilla": [
+        {
+          "id": "v1",
+          "dorsal": "1",
+          "posicion": "Portero",
+          "nombre": "Javier Fernández Valverde",
+          "edad": 47,
+          "pj": 7,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v4",
+          "dorsal": "4",
+          "posicion": "Carrilero",
+          "nombre": "isma Gómez Perea",
+          "edad": 50,
+          "pj": 8,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v5",
+          "dorsal": "5",
+          "posicion": "",
+          "nombre": "Oskar Aleixandre Haro",
+          "edad": 56,
+          "pj": 8,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v6",
+          "dorsal": "6",
+          "posicion": "Medio",
+          "nombre": "Sergio Fuentes Moreno",
+          "edad": 48,
+          "pj": 9,
+          "goles": 15,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v7",
+          "dorsal": "7",
+          "posicion": "Carrilero",
+          "nombre": "Carlos Aragones Farre",
+          "edad": 43,
+          "pj": 4,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v9",
+          "dorsal": "9",
+          "posicion": "Delantero",
+          "nombre": "Sergi Giménez Imbernon",
+          "edad": 33,
+          "pj": 4,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v10",
+          "dorsal": "10",
+          "posicion": "Medio",
+          "nombre": "Cristian Pocostales Yuste",
+          "edad": 39,
+          "pj": 9,
+          "goles": 10,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v11",
+          "dorsal": "11",
+          "posicion": "Medio",
+          "nombre": "Juan Pablo Cortés Mossello",
+          "edad": 31,
+          "pj": 5,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v13",
+          "dorsal": "13",
+          "posicion": "",
+          "nombre": "jose antonio ruiz Pecho",
+          "edad": 50,
+          "pj": 7,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v15",
+          "dorsal": "15",
+          "posicion": "",
+          "nombre": "Francisco javier Barranco Gonzalez",
+          "edad": 38,
+          "pj": 6,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v",
+          "dorsal": "",
+          "posicion": "",
+          "nombre": "Joaquin Carbonell Guijaro",
+          "edad": 53,
+          "pj": 5,
+          "goles": 1,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v",
+          "dorsal": "",
+          "posicion": "",
+          "nombre": "oriol mansilla de frutos",
+          "edad": 46,
+          "pj": 5,
+          "goles": 0,
+          "amarillas": 0,
+          "rojas": 0
+        },
+        {
+          "id": "v",
+          "dorsal": "",
+          "posicion": "",
+          "nombre": "renzo omar pintado",
+          "edad": null,
+          "pj": 6,
+          "goles": 0,
+          "amarillas": 1,
+          "rojas": 1
+        },
+        {
+          "id": "v-",
+          "dorsal": "-",
+          "posicion": "Entrenador/a",
+          "nombre": "vicente fuentes vidal",
+          "edad": null,
           "pj": 0,
           "goles": 0,
           "amarillas": 0,
@@ -1838,165 +2008,6 @@
         }
       ]
     },
-    "Almeda Veteranos": {
-      "id": "4675",
-      "plantilla": [
-        {
-          "id": "v1",
-          "dorsal": "1",
-          "posicion": "Portero",
-          "nombre": "Javier Fernández Valverde",
-          "edad": 47,
-          "pj": 6,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v4",
-          "dorsal": "4",
-          "posicion": "Carrilero",
-          "nombre": "isma Gómez Perea",
-          "edad": 50,
-          "pj": 7,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v5",
-          "dorsal": "5",
-          "posicion": "",
-          "nombre": "Oskar Aleixandre Haro",
-          "edad": 56,
-          "pj": 7,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v6",
-          "dorsal": "6",
-          "posicion": "Medio",
-          "nombre": "Sergio Fuentes Moreno",
-          "edad": 48,
-          "pj": 8,
-          "goles": 14,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v7",
-          "dorsal": "7",
-          "posicion": "Carrilero",
-          "nombre": "Carlos Aragones Farre",
-          "edad": 43,
-          "pj": 4,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v9",
-          "dorsal": "9",
-          "posicion": "Delantero",
-          "nombre": "Sergi Giménez Imbernon",
-          "edad": 33,
-          "pj": 4,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v10",
-          "dorsal": "10",
-          "posicion": "Medio",
-          "nombre": "Cristian Pocostales Yuste",
-          "edad": 39,
-          "pj": 8,
-          "goles": 8,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v11",
-          "dorsal": "11",
-          "posicion": "Medio",
-          "nombre": "Juan Pablo Cortés Mossello",
-          "edad": 31,
-          "pj": 5,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v13",
-          "dorsal": "13",
-          "posicion": "",
-          "nombre": "jose antonio ruiz Pecho",
-          "edad": 50,
-          "pj": 6,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v15",
-          "dorsal": "15",
-          "posicion": "",
-          "nombre": "Francisco javier Barranco Gonzalez",
-          "edad": 38,
-          "pj": 6,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v",
-          "dorsal": "",
-          "posicion": "",
-          "nombre": "Joaquin Carbonell Guijaro",
-          "edad": 53,
-          "pj": 5,
-          "goles": 1,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v",
-          "dorsal": "",
-          "posicion": "",
-          "nombre": "oriol mansilla de frutos",
-          "edad": 46,
-          "pj": 4,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        },
-        {
-          "id": "v",
-          "dorsal": "",
-          "posicion": "",
-          "nombre": "renzo omar pintado",
-          "edad": null,
-          "pj": 5,
-          "goles": 0,
-          "amarillas": 1,
-          "rojas": 1
-        },
-        {
-          "id": "v-",
-          "dorsal": "-",
-          "posicion": "Entrenador/a",
-          "nombre": "vicente fuentes vidal",
-          "edad": null,
-          "pj": 0,
-          "goles": 0,
-          "amarillas": 0,
-          "rojas": 0
-        }
-      ]
-    },
     "Bolivia Dortmund": {
       "id": "3985",
       "plantilla": [
@@ -2006,8 +2017,8 @@
           "posicion": "Defensa",
           "nombre": "Aarón Padilla Grajeda",
           "edad": 21,
-          "pj": 7,
-          "goles": 0,
+          "pj": 8,
+          "goles": 1,
           "amarillas": 0,
           "rojas": 0
         },
@@ -2017,7 +2028,7 @@
           "posicion": "Medio",
           "nombre": "Alex Rodríguez Bejarano",
           "edad": 22,
-          "pj": 7,
+          "pj": 8,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2028,7 +2039,7 @@
           "posicion": "Medio",
           "nombre": "Fran Torres Pereyra",
           "edad": 22,
-          "pj": 8,
+          "pj": 9,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2039,7 +2050,7 @@
           "posicion": "Medio",
           "nombre": "Pau Calpe Tomé",
           "edad": 22,
-          "pj": 8,
+          "pj": 9,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2050,7 +2061,7 @@
           "posicion": "Defensa",
           "nombre": "Alejandro Herrero Terrero",
           "edad": 22,
-          "pj": 8,
+          "pj": 9,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2094,7 +2105,7 @@
           "posicion": "Medio",
           "nombre": "Adrián Sánchez Rivas",
           "edad": 22,
-          "pj": 7,
+          "pj": 8,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2105,7 +2116,7 @@
           "posicion": "Medio",
           "nombre": "Adrià León Aris",
           "edad": 23,
-          "pj": 7,
+          "pj": 8,
           "goles": 1,
           "amarillas": 0,
           "rojas": 0
@@ -2116,7 +2127,7 @@
           "posicion": "Portero",
           "nombre": "Pablo Jiménez Prieto",
           "edad": 23,
-          "pj": 8,
+          "pj": 9,
           "goles": 0,
           "amarillas": 0,
           "rojas": 0
@@ -2127,8 +2138,8 @@
           "posicion": "Delantero",
           "nombre": "Alex Villalba Zarcero",
           "edad": 21,
-          "pj": 7,
-          "goles": 2,
+          "pj": 8,
+          "goles": 3,
           "amarillas": 0,
           "rojas": 0
         },
@@ -2138,8 +2149,8 @@
           "posicion": "Delantero",
           "nombre": "Luis Fernando Vasquez Honor",
           "edad": 22,
-          "pj": 9,
-          "goles": 0,
+          "pj": 10,
+          "goles": 1,
           "amarillas": 0,
           "rojas": 0
         },
@@ -2157,5 +2168,12 @@
       ]
     }
   },
-  "sanciones": []
+  "sanciones": [
+    {
+      "jugador": "RUBEN LOPEZ",
+      "equipo": "Menuda Banda FC",
+      "partidos": 5,
+      "motivo": "Art. 1.4"
+    }
+  ]
 }
